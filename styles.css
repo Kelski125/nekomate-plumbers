@@ -1669,3 +1669,29 @@
     white-space: nowrap !important;
   }
 }
+
+/* Project photography */
+.service-card-image {
+  aspect-ratio: 16 / 10;
+  margin: -1.85rem -1.85rem 1.25rem;
+  overflow: hidden;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  background: var(--cream);
+}
+
+.service-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-card-image img {
+  transform: scale(1.025);
+}
+
+.services-gallery-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.25rem;
+}
